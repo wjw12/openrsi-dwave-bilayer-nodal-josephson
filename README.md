@@ -126,3 +126,7 @@ The relative rounding error of $R_1$ is about $10^{-6}$ at $\eta=0.01$ and grows
 ## Reference
 
 arXiv:2607.00630 (v4) gives the same quasiparticle energies (with a pairing shell of finite width), the $T=0$, $\theta=45^\circ$ fourth-order coefficient as a momentum integral, which equals $\pi/16$ in the units used here (its harmonics have the opposite sign convention), and the low-temperature slope of the overall stiffness at $\phi=0$, $\theta=45^\circ$. It writes the remainder of the expansion as $o(t^4)$.
+
+## License
+
+The author’s original code, text, data and agent trajectories in this revision are licensed under [MIT + No Capture v1.1 (MITNC-1.1)](LICENSE). Third-party materials retain their own terms. Earlier grants and Physics Commons submission terms remain unchanged.
